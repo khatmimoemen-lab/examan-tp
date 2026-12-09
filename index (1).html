@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Club Robotique Campus</title>
+  <link rel="stylesheet" href="style (1).css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#accueil">CR <span>CLUB ROBOTIQUE</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
+    <nav id="nav">
+      <a href="#accueil">Accueil</a>
+      <a href="#activites">Activités</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Changer le thème">◐</button>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-text">
+        <p class="small-title">ÉCOLE SUPÉRIEURE DES COMMUNICATIONS DE TUNIS</p>
+        <h1>Découvrez le <span>Club Robotique</span></h1>
+        <p>Explorez l’innovation, construisez l’avenir et rejoignez une communauté de passionnés.</p>
+        <a class="button" href="#activites">Découvrir nos activités</a>
+      </div>
+      <div class="robot">🤖</div>
+    </section>
+
+    <section class="section">
+      <p class="small-title">NOTRE MISSION</p>
+      <h2>Apprendre en construisant</h2>
+      <p class="intro">Le Club Robotique rassemble les étudiants autour de projets pratiques : programmation, électronique, conception et travail en équipe.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="icon">⚙</div>
+          <h3>Créer</h3>
+          <p>Imaginer et fabriquer des prototypes qui répondent à des défis concrets.</p>
+        </article>
+        <article class="card">
+          <div class="icon">⌘</div>
+          <h3>Programmer</h3>
+          <p>Découvrir le code, les capteurs et les systèmes intelligents.</p>
+        </article>
+        <article class="card">
+          <div class="icon">✦</div>
+          <h3>Partager</h3>
+          <p>Apprendre ensemble, échanger des idées et présenter ses réalisations.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section activities" id="activites">
+      <p class="small-title">EXPLORER · APPRENDRE · RÉALISER</p>
+      <h2>Nos activités</h2>
+      <p class="intro">Des ateliers pour transformer une idée en prototype.</p>
+      <input type="search" id="search" placeholder="Rechercher une activité..." aria-label="Rechercher une activité">
+      <div class="cards" id="activityList">
+        <article class="card activity" data-search="drone aérien pilotage">
+          <div class="activity-icon">✣</div><h3>Drone intelligent</h3>
+          <p>Découvrir le pilotage, les capteurs et la navigation autonome.</p>
+        </article>
+        <article class="card activity" data-search="suiveur ligne électronique capteur">
+          <div class="activity-icon">⌁</div><h3>Suiveur de ligne</h3>
+          <p>Assembler un robot qui suit un parcours grâce à ses capteurs.</p>
+        </article>
+        <article class="card activity" data-search="bras robotique mécanique">
+          <div class="activity-icon">⚙</div><h3>Bras robotique</h3>
+          <p>Comprendre les mouvements et la commande d’un bras robotisé.</p>
+        </article>
+        <article class="card activity" data-search="arduino programmation">
+          <div class="activity-icon">&lt;/&gt;</div><h3>Atelier Arduino</h3>
+          <p>Programmer une carte et utiliser des composants électroniques.</p>
+        </article>
+        <article class="card activity" data-search="impression 3d conception">
+          <div class="activity-icon">◇</div><h3>Prototypage 3D</h3>
+          <p>Transformer un modèle numérique en objet physique.</p>
+        </article>
+        <article class="card activity" data-search="défis compétition équipe">
+          <div class="activity-icon">✦</div><h3>Défis robotiques</h3>
+          <p>Collaborer pour résoudre des défis et créer un projet collectif.</p>
+        </article>
+      </div>
+      <p id="noResults" hidden>Aucune activité trouvée.</p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div>
+        <p class="small-title">UNE QUESTION ? UNE IDÉE ?</p>
+        <h2>Contactez-nous</h2>
+        <p>Débutant ou passionné, la curiosité et l’envie d’apprendre sont les bienvenues.</p>
+        <p><strong>Établissement</strong><br>École Supérieure des Communications de Tunis</p>
+        <p><strong>E-mail</strong><br>club.robotique@example.com</p>
+      </div>
+      <form id="contactForm">
+        <h3>Envoyer un message</h3>
+        <label for="name">Nom complet</label>
+        <input id="name" type="text" required>
+        <label for="email">Adresse e-mail</label>
+        <input id="email" type="email" required>
+        <label for="message">Votre message</label>
+        <textarea id="message" rows="5" required></textarea>
+        <button class="button" type="submit">Envoyer</button>
+        <p id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <strong>CLUB ROBOTIQUE CAMPUS</strong>
+    <p>Explorer l’innovation. Construire l’avenir.</p>
+    <p>© 2026 — Projet pédagogique</p>
+  </footer>
+</body>
+</html>
